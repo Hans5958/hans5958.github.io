@@ -2,4 +2,4 @@ _site
 .sass-cache
 .jekyll-metadata
 public/
-Gemfile.loc
+Gemfile.lock
