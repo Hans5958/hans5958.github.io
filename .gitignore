@@ -1,5 +1,7 @@
-_site
-.sass-cache
-.jekyll-metadata
-public/
-Gemfile.lock
+_site/
+.vscode/
+
+site/.jekyll-metadata
+site/.git-metadata/
+site/.sass-cache/
+site/.jekyll-cache/

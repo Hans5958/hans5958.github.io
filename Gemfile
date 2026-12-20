@@ -1,9 +1,14 @@
+# To update the dependencies, run this on Windows:
+# del /f /s /q Gemfile.lock && bundle install && bundle lock --add-platform ruby x86_64-linux
+
 source "https://rubygems.org"
-ruby RUBY_VERSION
 
-# This will help ensure the proper Jekyll version is running.
-gem "jekyll", "3.4.0"
-
-# Windows does not include zoneinfo files, so bundle the tzinfo-data gem
-gem 'tzinfo-data', platforms: [:mingw, :mswin, :x64_mingw, :jruby]
-
+gem "jekyll", git: "https://github.com/jekyll/jekyll.git"
+group :jekyll_plugins do
+end
+platforms :mingw, :x64_mingw, :mswin, :jruby do
+  gem "tzinfo", "~> 1.2"
+  gem "tzinfo-data"
+end
+gem "wdm", "~> 0.2.0", :platforms => [:mingw, :x64_mingw, :mswin]
+gem "bigdecimal"
