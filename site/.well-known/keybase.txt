@@ -89,6 +89,16 @@ To do so, I am signing this object:
       "uid": "e336057f1bdb7fc297b62a2ed18a6019",
       "username": "hans5958"
     },
+    "merkle_root": {
+      "ctime": 1798026398,
+      "hash_meta": "07c785f82d156313e93759b84b63caa4039300ab7287e3229a9eb2750286ff6f",
+      "seqno": 27947259
+    },
+    "revoke": {
+      "sig_ids": [
+        "640bdab81eda1519aea57306d1fe19c7589bc14eaa641e0734dc253b67dfa7e30f"
+      ]
+    },
     "service": {
       "hostname": "hans5958.github.io",
       "protocol": "https:"
@@ -96,36 +106,39 @@ To do so, I am signing this object:
     "type": "web_service_binding",
     "version": 1
   },
-  "ctime": 1657593993,
+  "ctime": 1798026353,
   "expire_in": 157680000,
-  "prev": "ebe3f35070830cddf57781549ba192dc1dcf18847c4dc2fb01aa891ee12db6e2",
-  "seqno": 32,
+  "prev": "30a9982efd6ab36e132256616bf2bee5facea590f51cfc71d98b24e3201800f7",
+  "seqno": 43,
   "tag": "signature"
 }
 
 which yields the signature:
 
 -----BEGIN PGP MESSAGE-----
-Version: Keybase OpenPGP v2.1.13
+Version: Keybase OpenPGP v2.1.17
 Comment: https://keybase.io/crypto
 
-yMIpAnicrVJbSBVBGD6mlp1DVyIsq4eFsMJkZm8ze8LoRtDNKLJIjePO7uxxUc85
-nl2PpUkSSBe6oBEFZRlFaaVBZGpPagZFYlSgGFZmdNcykKwoa9bqJXps5mGYf77v
-m+/7+dsmRLvcUS086VhBo0ui7racKnCR9t59xRwJ6js4bzGXQ0cPmqtTy/blmDrn
-5QBkm0DVwDymQCQIAgMBHREBIREJROY1A/GaCClFkiBginWCeBnJSDNEAJCiCDxQ
-uSTOMAN+Gg6FzYDNZBmJaghRiEVCZUAB4HUDI4XHBOpUExGgGGBCGDE7aDkMZo6o
-Fk02g6zGLr5Re//A/2ffBaNyVBBkICEDEgYzNF5BTEHlqQ6xKgOoOECLhgNqHmXo
-bDVgSYqEuZIkjlUjpkadxjpJ/kIk+007u4D8ShUKB+2gFsx13m07ZHkdvr0j5BAK
-KfH9lvIRM6CzbjJGhIYtMxjgvJAhNdt0tKEsIUkRWIAkjm4PmWHqMx2EhGQM2HL+
-oREnE6GCIUgAASwATdcNCSEMJVEhKlR4XYO6ZkCMRaSJusYbBEBVxQprGOR1IlOe
-c8LlB4KcV+CZT9XPNC3TH1DtgjDlSlqbM2NcUW7X2Ngxzpi53OMn/xm+9d/GfU8o
-qhg8EtNj5ixb2libJvzIqL6yXM3sajs1sqvly+Eud2iQvzi359bnvutlJwbenEk4
-OO9tfN3U++eL6z7NKmv1FM109foHmktTjyRM78wvz3p1aGDbxtV7Krf0n6tYkpKR
-NXdleqSm69PW2If70+K2Jl5Qa/fOqO/GqfcWPRu+0m0VVi3ouJnwuOnN5aLZRyMt
-6Z3c8XMHClPQx7LqMXnAk3r0aW3c8MumGcOVDUpM2vuo3asrJ56G0XtmbtpZ+q79
-68V1WvKqD8N3LrX13Zjz2tNf1bP2wdXyfZx++2R94osJ1/Ym1jRuOBb/KJTnWdww
-vyulLtadNfRk4dCUSU/Pep6vuTBtZPNPQd5HdA==
-=xdxV
+yMKyAnicrZNbaB1FGMdPTGtNatT6orVR7AoqTQhz2bkd8VorWqQNKoqNejKz+805
+y8k5e7K7OTaWE6/gLVYqB4vWCrZC1JbagghVtDGoqam0Fgzx8iQR+2SeRJ8UZ6Mi
+FB/deVhm9v/9v//8ZufTns5Cd8cnxJy8FTpbHSdmWmOFat97ozs8E4fjXnGHV4Xl
+F4yEkGalahR6RQ9hNwzWVhIJyDcCIytQKAwVwhfUcBJYQQIfAwhGqQQZGkG44CKw
+PkJCKUqQ9vo9G9XLkDSSqJ45W1cEgRCApW+AI0CIhFYKRaTBIQS+QCCRNMYVVuI0
+r3DhjE5hIIrdmpuUluP9h/5/zj22bAeUcsSExcbJbECUcA6aQIil5girXJhCUtc1
+cOqKrqdMMem1+r0aJNURKCVxnOVwgyzKJVgoiQinSroN6rRSqkGm89giEJK50CFm
+nGIKigqmjKPEaaC1j6iiCGkXVQqghCitwBDBEJHcWm5djhRG67FXJEL5gjDlIiTQ
+jKuQd0+jsuOWesUhj/vIhNpIDKHGDCsNmgmKeIgtYBUIJpUJsA9acwcJCeqHAWEO
+nAitdr2R9R5s5d2SZhQsm+cHdRaAgXKUVcbMX4fWSOIsDuKR/HuWNdJijicbb+QF
+D4Mp/W1VMlE9dD+Lq2hCkkZx3eFyyrPIMdrvwfZGlEApyhVMcInck/eBprOkSCsl
+CdiQa0M5YIeLcY65scQAMKsDt2WFLMOBDQQOlTTEd1ARdkZW/IvSd60yXXaejl9d
+Z2MJeK2Z6QdWFDq6C+euPCe/RYXurov+uVuPRucVjlzX/uPyb+ZXbW6Xuz8YrE/u
+H23PHX55etuG+OS2NW8Mn15cv+K1m5Z6O/fitS8K+tHP2a+Vn24+teuzC+meM/sO
+7559aipet7PNvt68L6vtHAoLbz9tgvNPn/k+vn4Lv+ToaHvw2A9r+Op2M538eOuB
+xen7Prcf7t6/uOWUKMzv5c1Vve17hw5+Ab1XTxytbUDXntjT9+raK4/NLnTd+fz7
+z67veuuu+aV3D80/uan14+Ms3T4Q9za+vWLXgannrpp75PVrCgd/50u/zOL7H7vx
+jsHjl740NXN8eOvCO3cXL1i4/cjFt9SGKyu91T33fPXQ+MTGTc1D7Tc3rrvtu9nL
+fpubnJi7oeeZL1954oW+PwHxC3lA
+=8lgq
 -----END PGP MESSAGE-----
 
 And finally, I am proving ownership of this host by posting or
