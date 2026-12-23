@@ -202,4 +202,71 @@ appending to this document.
 View my publicly-auditable identity here: https://keybase.io/hans5958
 
 ==================================================================
+==================================================================
+https://keybase.io/hans5958
+--------------------------------------------------------------------
 
+I hereby claim:
+
+  * I am an admin of https://hans5958-mws.gitlab.io
+  * I am hans5958 (https://keybase.io/hans5958) on keybase.
+  * I have a public key with fingerprint CF7E C77E 184B E60E 002D  F879 28B1 DEC4 70E8 08BB
+
+To do so, I am signing this object:
+
+{
+  "body": {
+    "key": {
+      "eldest_kid": "01010b1af828e04b710f70d7b377473b62cf72c41ee75338e8db726767cf400799320a",
+      "fingerprint": "cf7ec77e184be60e002df87928b1dec470e808bb",
+      "host": "keybase.io",
+      "key_id": "28b1dec470e808bb",
+      "kid": "01010b1af828e04b710f70d7b377473b62cf72c41ee75338e8db726767cf400799320a",
+      "uid": "e336057f1bdb7fc297b62a2ed18a6019",
+      "username": "hans5958"
+    },
+    "service": {
+      "hostname": "hans5958-mws.gitlab.io",
+      "protocol": "https:"
+    },
+    "type": "web_service_binding",
+    "version": 1
+  },
+  "ctime": 1798025937,
+  "expire_in": 157680000,
+  "prev": "68ada86c5a3882fa209c56d84771ef4e81c5e0eef5980fe978019e5b11c18d26",
+  "seqno": 42,
+  "tag": "signature"
+}
+
+which yields the signature:
+
+-----BEGIN PGP MESSAGE-----
+Version: Keybase OpenPGP v2.1.17
+Comment: https://keybase.io/crypto
+
+yMIpAnicrZJbSBVBGMePWlZ2tZ6iKFilqExnZi8zex7sShekqKCCtE47u9/qpufs
+8eyqSVmESRRBIEFGdKGih8wuZkQFpWFpFt0IKcqgCKTQsnu9WLNWL9FjMw/DfPz/
+v/l/H9M6MiWUltRC+N35kFKVdLvlaFmoeEbjg00Sd61KKbxJKoaBA0os8PxIsWNJ
+YQlhsTk2bEYYIIVTjGyKLMplShUqc42YNiWmggGoKssMmMUp0ahGTVtBiOq6TJAh
+ZUm2EyuERDzhxHyBFSYwKQXMFA4aAoSIZTOqE8axBaZCETDEOBfGItcLHCIcNzzI
+dlxRE5fIQLx/6P9z7rIBHMiyhlRqYy5ktkl0KggGAQszQ0NYD4QeJGJGFIS6yIh5
+qq4yqSpLEtVyx4RgsEEnfylmRiu87ELHLzH4r87iCdd3Tbck0Ph+3AsHDL8yHpgq
+gEd+4yLciVliosJRDgnPcWNSGAul6TsBH1OdIaLqMs2SYGPcSUDECRQq1RgSK3gH
+ygVSY4ZlMM1UDZkxYhsE6aaqWUyhFIOtAMOmCgjAVgXQBp0y0SyoHGMTM4toUtBg
+acyVwgoROY1CwfScwpjhlyVAqrreXDAolJQWSh2cHHy1UNqwMX8+4NsdQ/qnPF+V
+kjlvtzv7+KODeUuuhGpedVcM3tk19+b5L+svfqpfObGht2KnMqVr1OFFl6Trh064
+o2tqcvd21tTeftzc1vJ6S2+3nFo7Y01OZmrew4LLG71FnX1Sx4im/PIFSntR17s7
+0S6trvUl7t86mcypXp3X0zl23bd9Tw5Mmp8eb7u6tH/7tIWDFrw40pP8uang1sn3
+czI25P/4QLQLF3ftefn9WdMOdu9g6fonW4ben/7Rsdoal/cvq5v04mtuRrS6/VzS
+uj1nk0/V5XaHKodHe+r35xwbn9Z4mj5tPdNRPWHC2obsPG1V+v3mA2fJtcUZu65t
+fvNx2yyc3zuv8YbetPXxir7ecU+nGj8B1QxHXg==
+=y+LM
+-----END PGP MESSAGE-----
+
+And finally, I am proving ownership of this host by posting or
+appending to this document.
+
+View my publicly-auditable identity here: https://keybase.io/hans5958
+
+==================================================================
