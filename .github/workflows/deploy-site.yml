@@ -8,9 +8,6 @@ on:
     paths:
       - .github/workflows/deploy-site.yml
       - site/**
-      - Gemfile
-      - Gemfile.lock
-      - _config.yml
 
 concurrency:
   group: pages
@@ -23,22 +20,12 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
-      - name: Setup ruby
-        uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: 4.0.7
-          bundler-cache: true
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v6
-      - name: Build site
-        uses: limjh16/jekyll-action-ts@v2
-        with:
-          jekyll_src: site
-          custom_opts: --config _config.yml --trace
-        env:
-          JEKYLL_ENV: production
       - name: Upload GH Pages artifact
         uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
 
   deploy:
     name: Deployment

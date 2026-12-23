@@ -1,4 +1,0 @@
-source: site
-
-include:
-  - .well-known
